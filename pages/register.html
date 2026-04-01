@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/register.css">
+    <title>Register</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="left">
+                <div class="logo">
+                    <img src="../assets/icons/Icon.png" alt="icon">
+                </div>
+                <div class="text">
+                    <span class="rikkei-text">Rikkei</span>
+                    <span class="cinema-text">Cinema</span>
+                </div>
+            </div>
+
+            <div class="right">
+                <nav class="list-link">
+                    <a href="#">Trang chủ</a>
+                    <a href="#">Thông tin</a>
+                    <a href="#">Liên hệ</a>
+                </nav>
+
+                <button class="register">Đăng nhập</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="image">
+        </div>
+
+        <form id="register-form">
+
+            <div class="title">
+                <h2>Tạo tài khoản mới</h2>
+                <p>Đăng ký để đặt vé xem phim ngay hôm nay</p>
+            </div>
+
+            <div class="content-register">
+
+                <div class="form-group">
+                    <label>Họ và tên</label>
+                    <input type="text" id="name" placeholder="Nguyễn Văn A">
+                    <p class="error" id="error-name"></p>
+                </div>
+
+            
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="text" id="email" placeholder="email@example.com">
+                    <p class="error" id="error-email"></p>
+                </div>
+
+                <div class="form-group password-group">
+                    <label>Mật khẩu</label>
+                    <div class="icon">
+                        <input type="password" id="password" placeholder="*******">
+                        <img src="../assets/icons/eyeche.png" class="toggle-password">
+                    </div>
+                    <p class="error" id="error-password"></p>
+                </div>
+
+                <div class="form-group password-group">
+                    <label>Xác nhận mật khẩu</label>
+                    <div class="icon">
+                        <input type="password" id="confirm-password" placeholder="*******">
+                        <img src="../assets/icons/eyeche.png" class="toggle-password">
+                    </div>
+                    <p class="error" id="error-confirm"></p>
+                </div>
+  
+                <div class="agree">
+                    <input type="checkbox" id="agree">
+                    <label for="agree">
+                        Tôi đồng ý với
+                        <span class="highlight">điều khoản sử dụng</span>
+                        và chính sách bảo mật
+                    </label>
+                    <p class="error" id="error-checkbox"></p>
+                </div>
+
+            </div>
+
+            <div class="button-register">
+                <button type="submit" id="submit"> Đăng ký <span><img src="../assets/icons/exit.png"></span></button>
+            </div>
+
+            <div class="question">
+                <p>Đã có tài khoản? <a href="../pages/login.html">Đăng nhập ngay</a></p>
+            </div>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 RikkeiEdu. Tất cả quyền được bảo mật.</p>
+    </footer>
+    <script src="../js/register.js"></script>
+</body>
+
+</html>

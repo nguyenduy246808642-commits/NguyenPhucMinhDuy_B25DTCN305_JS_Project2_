@@ -1,0 +1,226 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0f172a;
+}
+
+header {
+    background-color: #181111;
+    position: relative;
+    z-index: 1;
+}
+main {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px);
+    padding: 40px 16px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 0;
+}
+
+.logo {
+    width: 25px;
+}
+
+.logo img {
+    width: 100%;
+}
+
+.text {
+    font-weight: 900;
+    font-size: 20px;
+    color: #fff;
+}
+
+.cinema-text {
+    color: #E60A15;
+}
+.image{      
+    width: 100%;
+    height: 100%;
+    background-image: url(../assets/images/sofa.png);
+    position:fixed;
+    inset: 0;
+    background-position: center;
+    background-size: cover;
+    z-index: 0;
+    background-repeat:no-repeat;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.list-link {
+    display: flex;
+    gap: 24px;
+}
+
+.list-link a {
+    text-decoration: none;
+    color: #CBD5E1;
+}
+
+.list-link a:hover {
+    color: #fff;
+}
+
+.register {
+    background: #E70814;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+#register-form {
+    width: 420px;
+    background: #111827;
+    border: 1px solid #1E293B;
+    border-radius: 12px;
+    z-index: 1;
+}
+
+.title {
+    text-align: center;
+    padding: 32px 24px 16px;
+}
+
+.title h2 {
+    color: white;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.title p {
+    color: #94A3B8;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.content-register {
+    padding: 0 24px 16px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: #CBD5E1;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.05);
+    color: white;
+    outline: none;
+}
+
+.icon {
+    position: relative;
+}
+
+.icon input {
+    width: 100%;
+    padding: 12px;
+    padding-right: 40px; 
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 16px;
+}
+
+.agree {
+    display: flex;
+    gap: 8px;
+    font-size: 13px;
+    color: #CBD5E1;
+    margin-top: 8px;
+}
+
+.highlight {
+    color: #E70814;
+    cursor: pointer;
+}
+
+.button-register {
+    padding: 16px 24px;
+}
+
+.button-register button {
+    width: 100%;
+    padding: 14px;
+    background: #E70814;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.button-register button:hover {
+    opacity: 0.9;
+}
+
+.question {
+    text-align: center;
+    padding-bottom: 24px;
+    font-size: 14px;
+    color: #94A3B8;
+}
+
+.question a {
+    color: #E70814;
+    text-decoration: none;
+}
+
+footer {
+   position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #94A3B8;
+    padding: 20px 0;
+    font-size: 13px;
+    background: rgba(0, 0, 0, 0.5); 
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+}
+input {
+    border: 1px solid #ccc;
+}
